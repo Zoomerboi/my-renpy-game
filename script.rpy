@@ -31,3 +31,4 @@ label start:
     # This ends the game.
     #kupal si emman
     return
+#ethan pogi
